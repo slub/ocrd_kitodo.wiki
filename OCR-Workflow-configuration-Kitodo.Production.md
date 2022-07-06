@@ -1,7 +1,7 @@
 Execute project-specific OCR workflows by binding an OCR workflow to a process template.
 When a new process is created, the OCR workflow file assigned to the process template is copied to the process folder.
 
-## Configuration
+# Configuration
 
 ## 1. OCR workflows folder configuration
 
