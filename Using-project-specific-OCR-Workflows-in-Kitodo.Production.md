@@ -1,12 +1,12 @@
 Execute project-specific OCR workflows by binding an OCR workflow to a process template.
 When a new process is created, the OCR workflow file assigned to the process template is copied as `ocr_workflow.sh` to the process folder.
-Our script_ocr.sh script detects and uses the `ocr_workflow.sh` file as OCR workflow when executing the OCR script steps. 
+Our `script_ocr.sh` script detects and uses the `ocr_workflow.sh` file as OCR workflow when executing the OCR script steps. 
 
 To provide this behavior in Kitodo.Production, perform the following steps:
 
 1. Configure OCR workflows folder 
    - Create folder `ocr_workflows` under `/usr/local/kitodo` to use default configuration or replace default path of `directory.ocr.workflow` property value in `kitodo_config.properties`
-   - Add OCR workflows with sh file extension to this folder
+   - Add OCR workflows with `*.sh` file extension to this folder
 2. Add OCR workflow client authorities to your client
    - Navigate to user roles and edit role you want to add the authorities
    - Under client authorities search for "OCR workflow" and assign rules to role
