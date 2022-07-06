@@ -9,7 +9,7 @@ To provide this behavior in Kitodo.Production, perform the following steps:
    - Add your OCR workflows with `*.sh` file extension to this folder
 2. Add OCR workflow client authorities to your client
    - Navigate to user roles and edit role you want to add the authorities
-   - Under client authorities search for "OCR workflow" and assign rules to role
+   - Under client authorities search for "OCR workflow" and assign authorities to role
 3. Assign OCR workflow to process template
    - Navigates to project and click on "New" -> "New OCR workflow"
    - Enter the title of the OCR workflow and select one OCR workflow file which you have stored in the OCR workflows folder
