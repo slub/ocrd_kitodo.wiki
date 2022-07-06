@@ -6,7 +6,7 @@ To provide this behavior in Kitodo.Production, perform the following steps:
 
 1. Configure OCR workflows folder 
    - Create folder `ocr_workflows` under `/usr/local/kitodo` to use default configuration or replace default path of `directory.ocr.workflow` property value in `kitodo_config.properties`
-   - Add OCR workflows with `*.sh` file extension to this folder
+   - Add your OCR workflows with `*.sh` file extension to this folder
 2. Add OCR workflow client authorities to your client
    - Navigate to user roles and edit role you want to add the authorities
    - Under client authorities search for "OCR workflow" and assign rules to role
