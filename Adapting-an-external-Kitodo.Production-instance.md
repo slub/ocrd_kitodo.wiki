@@ -8,7 +8,37 @@ If you just run…
 
     make prepare
 
-…you will also be instructed to do so. For example:
+…you will also be instructed to do so. 
+
+<details><summary>see output</summary>
+<p>
+
+```sh
+mkdir -p kitodo/.ssh/
+ssh-keygen -t rsa -q -f kitodo/.ssh/id_rsa -P '' -C 'Kitodo.Production key'
+	You should now install the private key kitodo/.ssh/id_rsa
+	to your own Kitodo.Production instance,
+	or conversely, install the existing public key ~/.ssh/id_rsa.pub
+	of your own Kitodo.Production instance
+	to ./ocrd/manager/.ssh/authorized_keys.
+mkdir -p ocrd/manager/.ssh/
+cp kitodo/.ssh/id_rsa.pub ocrd/manager/.ssh/authorized_keys
+ssh-keygen -t rsa -q -f ocrd/manager/.ssh/id_rsa -P '' -C 'OCR-D manager key'
+mkdir -p ocrd/controller/.ssh/
+cp ocrd/manager/.ssh/id_rsa.pub ocrd/controller/.ssh/authorized_keys
+mkdir -p kitodo/data/metadata/
+mkdir -p kitodo/overwrites/
+cp -r ./_resources/kitodo/data kitodo/overwrites/data
+mkdir -p kitodo/overwrites/data/ocr_workflows/
+cp ./_modules/ocrd_manager/ocr-workflow-default.sh kitodo/overwrites/data/ocr_workflows/
+	You should now copy kitodo/overwrites/data/scripts
+	to your own Kitodo.Production instance
+	(typically under /usr/local/kitodo).
+```
+
+</p></details>
+
+For example:
 
     scp -r kitodo/overwrites/data/scripts root@kitodo-server:/usr/local/kitodo
     scp root@kitodo-server:.ssh/id_rsa.pub ocrd/manager/.ssh/authorized_keys
