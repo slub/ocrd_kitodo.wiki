@@ -1,1 +1,1 @@
-Welcome to the kitodo_production_ocrd wiki!
+Welcome to the ocrd_kitodo Wiki!
