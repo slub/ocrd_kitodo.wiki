@@ -1,4 +1,4 @@
-If do not wish to run the built-in [Kitodo.Production container](https://github.com/slub/kitodo-production-docker) instance (by having `with-kitodo-production` in `$COMPOSE_PROFILES`), you may instead want to set up an **external** Kitodo.Production server to interoperate with the OCR-D Manager.
+If do **not** wish to run the built-in [Kitodo.Production container](https://github.com/slub/kitodo-production-docker) instance (by omitting `with-kitodo-production` in `$COMPOSE_PROFILES`), you may instead want to set up an **external** Kitodo.Production server to interoperate with the OCR-D Manager. This is how.
 
 You may not need all [OCR-D specific extensions](https://github.com/markusweigelt/kitodo-production/tree/ocrd-main) ([currently](https://github.com/slub/kitodo-production-docker/tree/b993910fc29588d03189ff3c5ab9bf951a023984), only a new tab in the project tab for configuring OCR workflow files). 
 
@@ -17,3 +17,4 @@ These scripts make reference to the `$OCRD_MANAGER` variable, which points to th
 
     echo 'export OCRD_MANAGER=ocrd-server:9022 >> ~/.bashrc' | ssh root@kitodo-server
 
+Then restart the Kitodo.Production server.
