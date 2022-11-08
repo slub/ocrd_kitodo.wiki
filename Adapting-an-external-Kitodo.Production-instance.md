@@ -11,3 +11,5 @@ If you just run…
    make prepare
 
 …you will also be instructed to do so.
+
+The scripts make reference to the `$OCRD_MANAGER` variable, which points to the OCR-D Manager instance (address:port). Make sure you export/set this variable appropriately for the Kitodo instance!
