@@ -38,13 +38,13 @@ cp ./_modules/ocrd_manager/ocr-workflow-default.sh kitodo/overwrites/data/ocr_wo
 
 </p></details>
 
-For example:
+For example (assuming your Kitodo instance's local username is `tomcat`):
 
-    scp -r kitodo/overwrites/data/scripts root@kitodo-server:/usr/local/kitodo
-    scp root@kitodo-server:.ssh/id_rsa.pub ocrd/manager/.ssh/authorized_keys
+    scp -r kitodo/overwrites/data/scripts tomcat@kitodo-server:/usr/local/kitodo
+    scp tomcat@kitodo-server:.ssh/id_rsa.pub ocrd/manager/.ssh/authorized_keys
 
 These scripts make reference to the `$OCRD_MANAGER` variable, which points to the OCR-D Manager instance (address:port). Make sure you export/set this variable appropriately for the Kitodo instance. For example:
 
-    echo 'export OCRD_MANAGER=ocrd-server:9022 >> ~/.bashrc' | ssh root@kitodo-server
+    echo 'export OCRD_MANAGER=ocrd-server:9022 >> ~/.bashrc' | ssh tomcat@kitodo-server
 
 Then restart the Kitodo.Production server.
