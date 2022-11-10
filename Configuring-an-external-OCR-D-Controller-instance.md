@@ -11,7 +11,7 @@ First, check out the Controller. Either
 ### credentials
 
 You will also need the public SSH key file for login from the Manager to the Controller,
-created on the ocrd_kitodo host via 'make prepare-keys` under `ocrd/controller/.ssh/authorized_keys`
+created on the ocrd_kitodo host via `make prepare-keys` under `ocrd/controller/.ssh/authorized_keys`
 ready on this machine.
 
 ## Setup
