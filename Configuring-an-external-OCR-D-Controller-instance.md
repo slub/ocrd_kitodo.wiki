@@ -130,3 +130,16 @@ and register the key file with them:
 Now, simply do:
 
     sudo service ssh start
+
+## Connect from ocrd_kitodo
+
+After you have set up the external OCR-D Controller instance, 
+you need to configure your OCR-D Manager for the connection.
+You can either customize its `.env` file, or simply export the
+respective environment variables on the shell (which will
+override the .env settings).
+
+For example:
+
+    export CONTROLLER_HOST=ocrserver # remote address
+    export CONTROLLER_PORT_SSH=8022 # or 22 for native SSH
