@@ -42,6 +42,7 @@ For example:
 
     echo "CONTROLLER_IMAGE=ghcr.io/slub/ocrd_controller:latest" > .env
     echo "CONTROLLER_HOST=ocrd-server" >> .env
+    echo "CONTROLLER_PORT_SSH=8022" >> .env
     echo "CONTROLLER_ENV_UID=$(id -u)" >> .env
     echo "CONTROLLER_ENV_GID=$(id -g)" >> .env
     echo "CONTROLLER_ENV_UMASK=0002"   >> .env
