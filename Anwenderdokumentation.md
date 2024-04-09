@@ -36,8 +36,8 @@ UB Braunschweig) zwei Optionen implementiert, die hier als "simple" und
 "complex" bezeichnet werden. 
 
 Der „simple“ Workflow besteht aus zwei Teilen: die Texterkennung selbst
-und die Umwandlung der Page-XML Dateien (ein standart OCR-D Output) ins
-sog. alto-Format:
+und die Umwandlung der PAGE-XML Dateien (ein standart OCR-D Output) ins
+Format ALTO-XML:
 
     tesserocr-recognize -P segmentation_level region -P model frak2021 -I OCR-D-IMG -O OCR-D-OCR
     fileformat-transform -P from-to "page alto" -P script-args "--no-check-border --dummy-word" -I OCR-D-OCR -O FULLTEXT
@@ -49,14 +49,14 @@ Texterkennung in einer bestimmten Reihenfolge durchgeführt. Als Ergebnis
 dieses Prozesses bekommt man für jede Seite eine PageXML-Datei, die den
 erkannten Text beinhaltet und weiter benutzt werden kann. Um die
 Ergebnisse auf einem Publikationsserver veröffentlichen zu können,
-benötigt man ggf. keine PageXML-, sondern alto-Dateien. Der zweite
+benötigt man ggf. kein PAGE-XML, sondern ALTO-XML. Der zweite
 Schritt des simplen Workflows – `ocrd-fileformat-transform` – generiert
-daher aus PageXML eine alto-Datei.
+daher aus PAGE- jeweils ALTO-Dateien.
 
 Im „complex“ Workflow werden die einzelne OCR-D Schritte (Binarisierung,
 Segmentierung, Dewarping und Erkennung) separat durchgeführt. Am Ende,
-genauso wie im simplen Workflow, werden die PageXML-Daten mithilfe des
-fileformat-transform Befehl ins alto-Format umgewandelt:
+genauso wie im simplen Workflow, werden die PageXML-Daten mithilfe von
+`ocrd-fileformat-transform` ins ALTO-Format umgewandelt:
 
     sbb-binarize -P model default-2021-03-09 -I OCR-D-IMG -O binar
     cis-ocropy-segment -I binar -O segment -P level-of-operation page
@@ -107,8 +107,8 @@ Damit wurde Texterkennung gestartet und läuft auf dem Server durch.
 ### 3.3 Ergebnisse anschauen und bewerten
 
 Wie bereits oben beschrieben, stehen als Ergebnis stehen am Ende des
-OCR-D-Prozesses das Verzeichnis mit Page-XML Dateien als auch das
-Verzeichnis mit den alto-Dateien. Außerdem gibt es ein zusätzliches
+OCR-D-Prozesses das Verzeichnis mit PAGE-Dateien als auch das
+Verzeichnis mit den ALTO-Dateien. Außerdem gibt es ein zusätzliches
 Verzeichnis, das auch die alto-Dateien beinhaltet, die speziell dafür
 formatiert sind in s. g. OCR-D-Browser visualisiert zu werden.
 OCR-D-Browser ermöglicht die Ergebnisse direkt nach dem Prozessieren
@@ -246,7 +246,7 @@ Kitodo-Verzeichnis (s. oben) inhaltlich identisch, aber anders benannt
 sind. Die werden von OCRD-Browser benutzt um die Ergebnisse zu
 visualisieren (s. Kapitel „Ergebnisse anschauen und bewerten“). Weitere
 Unterverzeichnisse beinhalten andere zwischenzeitliche Ergebnisse des
-Prozessierens (Page-XML Dateien; bei dem „complexen“ Prozessieren auch
+Prozessierens (PAGE-XML Dateien; bei dem „complexen“ Prozessieren auch
 die Ergebnisse aller Zwischenschritten, wie z. Bsp. Dewarping,
 Segmentierung und Binarisierung). Diese Daten können bei Bedarf weiter
 benutzt werden um die Texte auf den alternativen Plattformen zu
