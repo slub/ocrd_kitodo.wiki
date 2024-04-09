@@ -17,7 +17,7 @@ vereinfachen und zu beschleunigen.
 ## 2 Links
 
   - [OCR-D](https://ocr-d.de/)
-  - [Kitodo](<https://www.kitodo.org/)
+  - [Kitodo](https://www.kitodo.org/)
 
 ## 3 Anwenderdokumentation
 
@@ -211,7 +211,7 @@ Der Parameter Task-ID kann in diesem Fall
 (noch) beliebig gewählt werden. Ändern sich die Parameter wenig, kann
 natürlich durch weitere Skripte der Aufruf gekapselt werden, z.B.:
 
-    <Script-Name>.sh <Kitodo-ID> <Task-ID>.
+    <Script-Name>.sh <Kitodo-ID> <Task-ID>
 
 ### 4.4 Starten aus der Liste als Massenprozessieren 
 
