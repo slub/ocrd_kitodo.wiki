@@ -1,4 +1,3 @@
-# Dokumentation Kitodo/OCR-D 
 
 ## 1 Über das Projekt
 
