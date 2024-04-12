@@ -1,5 +1,3 @@
-# Workflow-Testergebnisse
-
 Die Vorgänge wurden aus der Kitodo-Oberfläche mit drei unten beschrieben
 Workflows prozessiert. Die Ergebnisse und die Rechenzeiten (gesamt und
 separat für jeden Workflow-Schritt) werden auf Folgeseiten gezeigt.
